@@ -1,243 +1,870 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Gallery of handcrafted work from The Rooted Robin."
-    />
-    <title>Gallery | The Rooted Robin</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&family=Parisienne&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="CSS/style.css" />
-    <script src="js/script.js" defer></script>
-  </head>
-  <body>
+<!-- =========================================================
+                    PAGE HEAD
+========================================================= -->
+<head>
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <meta
+    name="description"
+    content="Gallery of handcrafted work from The Rooted Robin."
+  />
+  <title>Gallery | The Rooted Robin</title>
+<!-- =========================================================
+                    GOOGLE FONTS
+========================================================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Montserrat:wght@400;500;600&amp;family=Parisienne&amp;display=swap"
+    rel="stylesheet"
+  />
+<!-- =========================================================
+                    CSS STYLESHEET
+========================================================= -->
+  <link rel="stylesheet" href="CSS/style.css" />
+<!-- =========================================================
+                    JAVASCRIPT FILE
+========================================================= -->
+  <script src="js/script.js" defer></script>
+<!-- =========================================================
+                    GALLERY SPECIFIC STYLING
+========================================================= -->
+  <style>
+    .gallery-item[hidden] {
+      display: none !important;
+    }
+    .gallery-item video {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
 <!-- =========================================================
                     SKIP TO CONTENT LINK
 ========================================================= -->
-    <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">
+    Skip to content
+  </a>
 <!-- =========================================================
                     HEADER
 ========================================================= -->
-    <header class="site-header">
+  <header class="site-header">
 <!-- =========================================================
                     WEBSITE BRAND
 ========================================================= -->
-      <a class="brand" href="index.html">
-        <span class="brand-mark">❧</span>
-        <span>
-          <strong>The Rooted Robin</strong>
-          <small>Natural • Handcrafted • Rooted</small>
-        </span>
-      </a>
+    <a
+      class="brand"
+      href="index.html"
+      aria-label="The Rooted Robin home"
+    >
+      <span class="brand-mark" aria-hidden="true">
+        ❧
+      </span>
+      <span>
+        <strong>The Rooted Robin</strong>
+        <small>Natural • Handcrafted • Rooted</small>
+      </span>
+    </a>
 <!-- =========================================================
                     MOBILE MENU BUTTON
 ========================================================= -->
-      <button
-        class="menu-button"
-        aria-expanded="false"
-        aria-controls="main-navigation"
-      >
-        Menu
-      </button>
+    <button
+      type="button"
+      class="menu-button"
+      aria-expanded="false"
+      aria-controls="main-navigation"
+    >
+      Menu
+    </button>
 <!-- =========================================================
-                  MAIN NAVIGATION
+                    MAIN NAVIGATION
 ========================================================= -->
-      <nav
-        id="main-navigation"
-        class="main-nav"
-        aria-label="Main navigation"
+    <nav
+      id="main-navigation"
+      class="main-nav"
+      aria-label="Main navigation"
+    >
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a
+        class="active"
+        href="gallery.html"
+        aria-current="page"
       >
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="products.html">Products</a>
-        <a class="active" href="gallery.html">Gallery</a>
-        <a class="nav-cta" href="contact.html">Contact</a>
-      </nav>
-    </header>
+        Gallery
+      </a>
+      <a class="nav-cta" href="contact.html">
+        Contact
+      </a>
+    </nav>
+  </header>
 <!-- =========================================================
                     MAIN PAGE CONTENT
 ========================================================= -->
-    <main id="main">
+  <main id="main">
 <!-- =========================================================
                     GALLERY PAGE HERO
 ========================================================= -->
-      <section class="page-hero">
-        <div>
-          <p class="eyebrow">From the workbench</p>
-          <h1>The Gallery</h1>
-          <p>
-            A growing collection of natural goods, jewelry, and one-of-a-kind
-            commissions.
-          </p>
-        </div>
-      </section>
+    <section class="page-hero">
+      <div>
+        <p class="eyebrow">
+          From the workbench
+        </p>
+        <h1>
+          The Gallery
+        </h1>
+        <p>
+          Discover the beauty of nature through our collection
+          of handmade self-care essentials, carefully crafted to
+          bring comfort, relaxation, and a touch of luxury to your
+          everyday routine.
+        </p>
+      </div>
+    </section>
 <!-- =========================================================
                     GALLERY CONTENT SECTION
 ========================================================= -->
-      <section class="content-section section-pad">
+    <section class="content-section section-pad">
 <!-- =========================================================
                     GALLERY FILTER BUTTONS
 ========================================================= -->
-        <div class="filters" aria-label="Gallery filters">
-          <button
-            class="filter active"
-            data-filter="all"
-          >
-            All work
-          </button>
-          <button
-            class="filter"
-            data-filter="care"
-          >
-            Self-care
-          </button>
-          <button
-            class="filter"
-            data-filter="jewelry"
-          >
-            Jewelry
-          </button>
-          <button
-            class="filter"
-            data-filter="custom"
-          >
-            Commissions
-          </button>
-        </div>
+      <div
+        class="filters"
+        role="group"
+        aria-label="Gallery filters"
+      >
+        <button
+          type="button"
+          class="filter active"
+          data-filter="all"
+          aria-pressed="true"
+        >
+          All Work
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="skin"
+          aria-pressed="false"
+        >
+          Skin Care
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="body"
+          aria-pressed="false"
+        >
+          Body Care
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="lip"
+          aria-pressed="false"
+        >
+          Lip Care
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="tea"
+          aria-pressed="false"
+        >
+          Teas
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="perfume"
+          aria-pressed="false"
+        >
+          Perfumes
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="holiday"
+          aria-pressed="false"
+        >
+          Holiday Collection
+        </button>
+        <button
+          type="button"
+          class="filter"
+          data-filter="video"
+          aria-pressed="false"
+        >
+          Watch Me Work
+        </button>
+      </div>
 <!-- =========================================================
                     GALLERY GRID
 ========================================================= -->
-        <div class="gallery-grid">
+      <div class="gallery-grid">
 <!-- =========================================================
-                    SELF-CARE ITEM
+                    BODY CARE - BATH BOMBS
 ========================================================= -->
-          <div class="gallery-item reveal" data-category="care">
-            <span>Self-care</span>
-          </div>
-<!-- =========================================================
-                    JEWELRY ITEM
-========================================================= -->
-          <div class="gallery-item reveal" data-category="jewelry">
-            <span>Jewelry</span>
-          </div>
-<!-- =========================================================
-                    COMMISSION ITEM
-========================================================= -->
-          <div class="gallery-item reveal" data-category="custom">
-            <span>Commission</span>
-          </div>
-<!-- =========================================================
-                    JEWELRY ITEM
-========================================================= -->
-          <div class="gallery-item reveal" data-category="jewelry">
-            <span>Jewelry</span>
-          </div>
-<!-- =========================================================
-                    SELF-CARE ITEM
-========================================================= -->
-          <div class="gallery-item reveal" data-category="care">
-            <span>Self-care</span>
-          </div>
-<!-- =========================================================
-                    COMMISSION ITEM
-========================================================= -->
-          <div class="gallery-item reveal" data-category="custom">
-            <span>Commission</span>
-          </div>
-<!-- =========================================================
-                    SELF-CARE ITEM
-========================================================= -->
-          <div class="gallery-item reveal" data-category="care">
-            <span>Self-care</span>
-          </div>
-<!-- =========================================================
-                    JEWELRY ITEM
-========================================================= -->
-          <div class="gallery-item reveal" data-category="jewelry">
-            <span>Jewelry</span>
-          </div>
-<!-- =========================================================
-                    COMMISSION ITEM
-========================================================= -->
-          <div class="gallery-item reveal" data-category="custom">
-            <span>Commission</span>
-          </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BathBomb.jpg"
+            alt="Handmade bath bomb"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BathBomb1.1.jpg"
+            alt="Handmade bath bomb"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BathBomb1.2.jpg"
+            alt="Handmade bath bomb"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BathBomb1.3.jpg"
+            alt="Handmade bath bomb"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BathBomb2.jpg"
+            alt="Handmade bath bomb"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BathBomb3.jpg"
+            alt="Handmade bath bomb"
+            loading="lazy"
+          />
+          <span>Body Care</span>
         </div>
 <!-- =========================================================
-                    GALLERY NOTE
+                    BODY CARE - BATH SALTS
 ========================================================= -->
-        <p class="gallery-note">
-          Product photographs can be added here as the collection grows.
-        </p>
-      </section>
-    </main>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BathSalts.jpg"
+            alt="Handcrafted bath salts"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
 <!-- =========================================================
-                    FOOTER
+                    BODY CARE - BODY SCRUBS AND SOAKS
 ========================================================= -->
-    <footer class="site-footer">
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BodyScrubs.jpg"
+            alt="Handcrafted body scrub"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BodySoak.jpg"
+            alt="Handcrafted body soak"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/BosyScrub2.jpg"
+            alt="Handcrafted body scrub"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+<!-- =========================================================
+                    HIBISCUS ROSEMARY SUGAR SCRUB
+========================================================= -->
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/HibiscusRosemaryNourishingSugarScrub.jpg"
+            alt="Hibiscus rosemary nourishing sugar scrub"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+<!-- =========================================================
+                    HERBAL INFUSED LOTION DROPS
+========================================================= -->
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/LotionDropsHerbalInfused.jpg"
+            alt="Herbal infused lotion drops"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+<!-- =========================================================
+                    SPICED VANILLA COLLECTION
+========================================================= -->
+        <div
+          class="gallery-item reveal"
+          data-category="body holiday"
+        >
+          <img
+            src="img/SpicedVanillaBodyScrub.jpg"
+            alt="Spiced vanilla body scrub"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div
+          class="gallery-item reveal"
+          data-category="body holiday"
+        >
+          <img
+            src="img/SpicedVanillaBodySrub2.jpg"
+            alt="Spiced vanilla body scrub"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div
+          class="gallery-item reveal"
+          data-category="body holiday"
+        >
+          <img
+            src="img/SpicedVanillaLotionDrops.jpg"
+            alt="Spiced vanilla lotion drops"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div
+          class="gallery-item reveal"
+          data-category="body holiday"
+        >
+          <img
+            src="img/SpicedVanillaLotionDrops2.jpg"
+            alt="Spiced vanilla lotion drops"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+<!-- =========================================================
+                    WHIPPED TALLOW
+========================================================= -->
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/WhippedTallowFrankincenseMyrrh.jpg"
+            alt="Whipped tallow with frankincense and myrrh"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/WhippedTallowHerbalInfused.jpg"
+            alt="Herbal infused whipped tallow"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+<!-- =========================================================
+                    WILDFLOWER SUGAR SCRUB
+========================================================= -->
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/WildflowerNourishingSugarScrub.jpg"
+            alt="Wildflower nourishing sugar scrub"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+<!-- =========================================================
+                    BODY WELLNESS PRODUCTS
+========================================================= -->
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/BreatheBetterRub.jpg"
+            alt="Breathe Better Rub"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/BreatheBetterRub6moKidFriendly.jpg"
+            alt="Breathe Better Rub kid-friendly version"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/Restandreset.jpg"
+            alt="Rest and Reset self-care product"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/WombOil.jpg"
+            alt="Handcrafted womb oil"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/WoundBalm.jpg"
+            alt="Handcrafted wound balm"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/WoundOil.jpg"
+            alt="Handcrafted wound oil"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+<!-- =========================================================
+                    ROOTED ROBIN COLLECTION
+========================================================= -->
+        <div class="gallery-item reveal" data-category="body">
+          <img
+            src="img/Stock.jpg"
+            alt="The Rooted Robin handcrafted product collection"
+            loading="lazy"
+          />
+          <span>Body Care</span>
+        </div>
+<!-- =========================================================
+                    SKIN CARE - DEWY MEADOW FACE TONER
+========================================================= -->
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/DewyMeadowFaceTonerSpray.jpg"
+            alt="Dewy Meadow face toner spray"
+            loading="lazy"
+          />
+          <span>Skin Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/DewyMeadowFaceTonerSpray2.jpg"
+            alt="Dewy Meadow face toner spray"
+            loading="lazy"
+          />
+          <span>Skin Care</span>
+        </div>
+<!-- =========================================================
+                    HOLY GRAIL EXFOLIATOR
+========================================================= -->
+        <div class="gallery-item reveal" data-category="skin">
+          <img
+            src="img/HolyGrailExfoliator.jpg"
+            alt="Holy Grail exfoliator"
+            loading="lazy"
+          />
+          <span>Skin Care</span>
+        </div>
+<!-- =========================================================
+                    LIP CARE
+========================================================= -->
+        <div class="gallery-item reveal" data-category="lip">
+          <img
+            src="img/HoneyBeeLipBalm.jpg"
+            alt="Honey Bee lip balm"
+            loading="lazy"
+          />
+          <span>Lip Care</span>
+        </div>
+        <div class="gallery-item reveal" data-category="lip">
+          <img
+            src="img/LipBalm.jpg"
+            alt="Handcrafted lip balm"
+            loading="lazy"
+          />
+          <span>Lip Care</span>
+        </div>
+        <div
+          class="gallery-item reveal"
+          data-category="lip holiday"
+        >
+          <img
+            src="img/SpicedVanillaLipBalm.jpg"
+            alt="Spiced vanilla lip balm"
+            loading="lazy"
+          />
+          <span>Lip Care</span>
+        </div>
+<!-- =========================================================
+                    TEAS AND APOTHECARY
+========================================================= -->
+        <div class="gallery-item reveal" data-category="tea">
+          <img
+            src="img/BerryBlissTea.jpg"
+            alt="Berry Bliss tea"
+            loading="lazy"
+          />
+          <span>Teas</span>
+        </div>
+        <div class="gallery-item reveal" data-category="tea">
+          <img
+            src="img/ElderberrySyrup.jpg"
+            alt="Handcrafted elderberry syrup"
+            loading="lazy"
+          />
+          <span>Teas</span>
+        </div>
+        <div class="gallery-item reveal" data-category="tea">
+          <img
+            src="img/Tea.jpg"
+            alt="Handcrafted tea blend"
+            loading="lazy"
+          />
+          <span>Teas</span>
+        </div>
+<!-- =========================================================
+                    PERFUME COLLECTION
+========================================================= -->
+        <div class="gallery-item reveal" data-category="perfume">
+          <img
+            src="img/BotanicalPerfumeCollection.jpg"
+            alt="Botanical perfume collection"
+            loading="lazy"
+          />
+          <span>Perfumes</span>
+        </div>
+        <div class="gallery-item reveal" data-category="perfume">
+          <img
+            src="img/MindfulMist.jpg"
+            alt="Mindful Mist"
+            loading="lazy"
+          />
+          <span>Perfumes</span>
+        </div>
+        <div class="gallery-item reveal" data-category="perfume">
+          <img
+            src="img/SexontheBeachSeaSaltSpray.jpg"
+            alt="Sex on the Beach sea salt spray"
+            loading="lazy"
+          />
+          <span>Perfumes</span>
+        </div>
+        <div class="gallery-item reveal" data-category="perfume">
+          <img
+            src="img/TheDivineNaturalPerfumeBodyOil.jpg"
+            alt="The Divine natural perfume body oil"
+            loading="lazy"
+          />
+          <span>Perfumes</span>
+        </div>
+<!-- =========================================================
+                    HOLIDAY COLLECTION
+========================================================= -->
+        <div class="gallery-item reveal" data-category="holiday">
+          <img
+            src="img/Candle.jpg"
+            alt="Handcrafted candle"
+            loading="lazy"
+          />
+          <span>Holiday Collection</span>
+        </div>
+        <div class="gallery-item reveal" data-category="holiday">
+          <img
+            src="img/ClayOrnaments.png"
+            alt="Handmade clay ornaments"
+            loading="lazy"
+          />
+          <span>Holiday Collection</span>
+        </div>
+        <div class="gallery-item reveal" data-category="holiday">
+          <img
+            src="img/ClayOrnaments2.jpg"
+            alt="Handmade clay ornaments"
+            loading="lazy"
+          />
+          <span>Holiday Collection</span>
+        </div>
+<!-- =========================================================
+                    CRANBERRY PEPPERMINT BODY SCRUB
+========================================================= -->
+        <div
+          class="gallery-item reveal"
+          data-category="body holiday"
+        >
+          <img
+            src="img/CranberryPeppermintBodyScrub.jpg"
+            alt="Cranberry peppermint body scrub"
+            loading="lazy"
+          />
+          <span>Holiday Collection</span>
+        </div>
+        <div
+          class="gallery-item reveal"
+          data-category="body holiday"
+        >
+          <img
+            src="img/CranberryPeppermintBodyScrub2.jpg"
+            alt="Cranberry peppermint body scrub"
+            loading="lazy"
+          />
+          <span>Holiday Collection</span>
+        </div>
+<!-- =========================================================
+                    HOLIDAY TEA COLLECTION
+========================================================= -->
+        <div
+          class="gallery-item reveal"
+          data-category="tea holiday"
+        >
+          <img
+            src="img/MerryandBrightTea.jpg"
+            alt="Merry and Bright tea"
+            loading="lazy"
+          />
+          <span>Holiday Collection</span>
+        </div>
+        <div
+          class="gallery-item reveal"
+          data-category="tea holiday"
+        >
+          <img
+            src="img/SilentNightTea.jpg"
+            alt="Silent Night tea"
+            loading="lazy"
+          />
+          <span>Holiday Collection</span>
+        </div>
+<!-- =========================================================
+                    WATCH ME WORK - VIDEO 01
+========================================================= -->
+        <div class="gallery-item reveal" data-category="video">
+          <video
+            controls
+            preload="metadata"
+            playsinline
+            aria-label="Watch The Rooted Robin packing products"
+          >
+            <source
+              src="img/Packing1.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support HTML video.
+          </video>
+          <span>Watch Me Work</span>
+        </div>
+<!-- =========================================================
+                    WATCH ME WORK - VIDEO 02
+========================================================= -->
+        <div class="gallery-item reveal" data-category="video">
+          <video
+            controls
+            preload="metadata"
+            playsinline
+            aria-label="Watch The Rooted Robin packing products"
+          >
+            <source
+              src="img/Packing2.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support HTML video.
+          </video>
+          <span>Watch Me Work</span>
+        </div>
+      </div>
+    </section>
+  </main>
+<!-- =========================================================
+                    THE ROOTED ROBIN FOOTER
+========================================================= -->
+  <footer class="site-footer">
 <!-- =========================================================
                     FOOTER BRAND INFORMATION
 ========================================================= -->
-      <div class="footer-brand">
-        <span class="brand-mark">❧</span>
-        <strong>The Rooted Robin</strong>
-        <p>
-          Natural goods &amp; handmade jewelry<br />
-          Shawano, Wisconsin
-        </p>
-      </div>
+    <div class="footer-brand">
+      <span class="brand-mark">
+        ❧
+      </span>
+      <strong>
+        The Rooted Robin
+      </strong>
+      <p>
+        Natural self-care goods &amp; handcrafted creations<br />
+        Shawano, Wisconsin
+      </p>
+    </div>
 <!-- =========================================================
                     FOOTER EXPLORE LINKS
 ========================================================= -->
-      <div>
-        <h2>Explore</h2>
-        <a href="about.html">About</a>
-        <a href="products.html">Products</a>
-        <a href="gallery.html">Gallery</a>
-      </div>
+    <div>
+      <h2>Explore</h2>
+      <a href="about.html">
+        About
+      </a>
+      <a href="products.html">
+        Products
+      </a>
+      <a href="gallery.html">
+        Gallery
+      </a>
+    </div>
 <!-- =========================================================
                     FOOTER CONTACT INFORMATION
 ========================================================= -->
-      <div>
-        <h2>Connect</h2>
-        <a href="mailto:contactmiha@proton.me">
-          contactmiha@proton.me
-        </a>
-        <a href="tel:+12243866089">
-          224-386-6089
-        </a>
+    <div>
+      <h2>Connect</h2>
+      <a href="mailto:contactmiha@proton.me">
+        contactmiha@proton.me
+      </a>
+      <a href="tel:+12243866089">
+        224-386-6089
+      </a>
 <!-- =========================================================
                     INSTAGRAM FOLLOW BUTTON
 ========================================================= -->
-        <a
-          href="https://www.instagram.com/the.rooted.robin/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="instagram-button"
-          aria-label="Follow The Rooted Robin on Instagram"
-        >
-          <span class="instagram-icon" aria-hidden="true">
-            <span class="instagram-camera">
-              <span class="instagram-lens"></span>
-              <span class="instagram-dot"></span>
-            </span>
+      <a
+        href="https://www.instagram.com/the.rooted.robin/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="instagram-button"
+        aria-label="Follow The Rooted Robin on Instagram"
+      >
+        <span class="instagram-icon" aria-hidden="true">
+          <span class="instagram-camera">
+            <span class="instagram-lens"></span>
+            <span class="instagram-dot"></span>
           </span>
-          <span class="instagram-text">FOLLOW ME</span>
-        </a>
-      </div>
+        </span>
+        <span class="instagram-text">
+          FOLLOW ME
+        </span>
+      </a>
+    </div>
 <!-- =========================================================
-                    COPYRIGHT
+                    THE ROOTED ROBIN COPYRIGHT
 ========================================================= -->
-      <p class="copyright">
-        © <span data-year></span> The Rooted Robin. Handcrafted with care.
-      </p>
-    </footer>
-  </body>
+    <p class="copyright">
+      © <span data-year></span>
+      The Rooted Robin. Handcrafted with care.
+    </p>
+  </footer>
+<!-- =========================================================
+                    BK CRAFTED DIGITAL FOOTER
+========================================================= -->
+<aside
+  class="bk-digital-footer"
+  aria-label="Website designed by BK Crafted Digital"
+>
+  <div class="bk-digital-banner">
+<!-- =========================================================
+                    BK CRAFTED DIGITAL BRAND IMAGE
+========================================================= -->
+    <img
+      src="img/bk-crafted-digital.webp"
+      alt="BK Crafted Digital. Woman-owned web design studio.
+      Where creativity meets code. Love this design?
+      Let's bring your own website to life.
+      Designed and developed by BK Crafted Digital."
+      width="1536"
+      height="1024"
+      loading="lazy"
+    />
+<!-- =========================================================
+                    CLICKABLE EMAIL ADDRESS
+========================================================= -->
+    <a
+      class="bk-email-link"
+      href="mailto:bkcrafteddigital@gmail.com"
+      aria-label="Email BK Crafted Digital at bkcrafteddigital@gmail.com"
+    ></a>
+<!-- =========================================================
+                    CLICKABLE PHONE NUMBER
+========================================================= -->
+    <a
+      class="bk-phone-link"
+      href="tel:+16127104519"
+      aria-label="Call BK Crafted Digital at 612-710-4519"
+    ></a>
+  </div>
+</aside>
+<!-- =========================================================
+                    GALLERY FILTERING JAVASCRIPT
+========================================================= -->
+  <script>
+    (() => {
+      /* Locate the gallery filter buttons */
+      const filterButtons = document.querySelectorAll(
+        ".filters .filter"
+      );
+      /* Locate every gallery item */
+      const galleryItems = document.querySelectorAll(
+        ".gallery-grid .gallery-item"
+      );
+      /* Add a click event to each filter button */
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const selectedFilter = button.dataset.filter;
+          /* Update the selected filter button */
+          filterButtons.forEach((filterButton) => {
+            const isActive = filterButton === button;
+            filterButton.classList.toggle(
+              "active",
+              isActive
+            );
+            filterButton.setAttribute(
+              "aria-pressed",
+              String(isActive)
+            );
+          });
+          /* Display gallery items matching the filter */
+          galleryItems.forEach((item) => {
+            const categories = (item.dataset.category || "")
+              .trim()
+              .split(/\s+/)
+              .filter(Boolean);
+            const shouldShow =
+              selectedFilter === "all" ||
+              categories.includes(selectedFilter);
+            item.hidden = !shouldShow;
+            /* Pause videos when they are filtered out */
+            if (!shouldShow) {
+              const video = item.querySelector("video");
+              if (video) {
+                video.pause();
+              }
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
 </html>

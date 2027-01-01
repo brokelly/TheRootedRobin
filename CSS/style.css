@@ -1558,15 +1558,6 @@ img {
   height: 8%;
 }
 
-/* Phone number positioning */
-
-.bk-phone-link {
-  top: 70%;
-  left: 65%;
-  width: 27%;
-  height: 8%;
-}
-
 /* Keyboard accessibility */
 
 .bk-email-link:focus-visible,

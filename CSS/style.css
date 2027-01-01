@@ -1501,10 +1501,9 @@ img {
   display: none;
 }
 /* =========================================================
-                    BK CRAFTED DIGITAL FOOTER
+                    J&L LEGACY DIGITAL FOOTER
 ========================================================= */
-
-.bk-digital-footer {
+.jl-digital-footer {
   width: 90%;
   max-width: 350px;
   margin: 15px auto;
@@ -1515,68 +1514,52 @@ img {
   text-align: center;
   box-sizing: border-box;
 }
-
 /* =========================================================
-                    BK BRANDING IMAGE CONTAINER
+                    J&L LEGACY DIGITAL BRANDING IMAGE CONTAINER
 ========================================================= */
-
-.bk-digital-banner {
+.jl-digital-banner {
   position: relative;
   width: 100%;
   margin: 0 auto;
 }
-
 /* =========================================================
-                    BK BRANDING IMAGE
+                    J&L LEGACY DIGITAL BRANDING IMAGE
 ========================================================= */
-
-.bk-digital-banner img {
+.jl-digital-banner img {
   display: block;
   width: 100%;
   height: auto;
   max-width: 100%;
   margin: 0 auto;
 }
-
 /* =========================================================
                     CLICKABLE CONTACT AREAS
 ========================================================= */
-
-.bk-email-link,
-.bk-phone-link {
+.jl-email-link {
   position: absolute;
   display: block;
   cursor: pointer;
 }
-
 /* Email address positioning */
-
-.bk-email-link {
-  top: 70%;
-  left: 9%;
-  width: 48%;
+.jl-email-link {
+  top: 69%;
+  left: 21%;
+  width: 59%;
   height: 8%;
 }
-
 /* Keyboard accessibility */
-
-.bk-email-link:focus-visible,
-.bk-phone-link:focus-visible {
+.jl-email-link:focus-visible {
   outline: 2px solid #f5c650;
   outline-offset: 3px;
 }
-
 /* =========================================================
-                    BK FOOTER - MOBILE RESPONSIVE
+                    J&L LEGACY DIGITAL FOOTER - MOBILE RESPONSIVE
 ========================================================= */
-
 @media (max-width: 560px) {
-
-  .bk-digital-footer {
+  .jl-digital-footer {
     width: 90%;
     max-width: 350px;
     margin: 10px auto;
     padding: 5px;
   }
-
 }

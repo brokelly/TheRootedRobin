@@ -1505,10 +1505,13 @@ img {
 ========================================================= */
 
 .bk-digital-footer {
-  width: 100%;
-  padding: 5px 10px;
+  width: 90%;
+  max-width: 350px;
+  margin: 15px auto;
+  padding: 5px;
   background-color: #041725;
-  border-top: 1px solid #f5c650;
+  border: 1px solid #f5c650;
+  border-radius: 6px;
   text-align: center;
   box-sizing: border-box;
 }
@@ -1520,7 +1523,6 @@ img {
 .bk-digital-banner {
   position: relative;
   width: 100%;
-  max-width: 350px;
   margin: 0 auto;
 }
 
@@ -1580,12 +1582,10 @@ img {
 @media (max-width: 560px) {
 
   .bk-digital-footer {
-    padding: 5px;
-  }
-
-  .bk-digital-banner {
-    width: 100%;
+    width: 90%;
     max-width: 350px;
+    margin: 10px auto;
+    padding: 5px;
   }
 
 }
